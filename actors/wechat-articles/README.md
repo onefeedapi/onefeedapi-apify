@@ -16,4 +16,6 @@ Select live, supply your own restricted OneFeedAPI key in the encrypted field, a
 
 Live rows go to the default dataset. OUTPUT contains a summary and nextCursor when available. Restrict access to the stored results.
 
-[Endpoint documentation](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/) · [Pricing](https://onefeedapi.com/pricing/) · support@onefeedapi.com
+## Usage limits
+
+Live mode uses your existing OneFeedAPI account credits. The USD limit applies to the data request only. It does not cap Apify charges. This independent integration is maintained by OneFeedAPI.
