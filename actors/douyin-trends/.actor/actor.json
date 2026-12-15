@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-douyin-trends",
+  "title": "Douyin Trends",
+  "description": "Read a Douyin ranking such as hot searches, rising topics or music.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

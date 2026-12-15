@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-xiaohongshu-search",
+  "title": "Xiaohongshu Note Search",
+  "description": "Search public notes by keyword and filter by post type, recency or engagement.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

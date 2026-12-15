@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-douyin-media",
+  "title": "Douyin Video Media Links",
+  "description": "Resolve a public video ID to media metadata and links. Only use content you have permission to access. This Actor does not download video files.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

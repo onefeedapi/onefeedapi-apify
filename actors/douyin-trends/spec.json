@@ -1,0 +1,19 @@
+{
+  "id": "douyin.trends.list",
+  "required": null,
+  "single": false,
+  "fields": {
+    "board": {
+      "title": "board",
+      "description": "Select one of the supported values.",
+      "type": "string",
+      "enum": [
+        "hot_search",
+        "rising",
+        "topics",
+        "searches",
+        "music"
+      ]
+    }
+  }
+}

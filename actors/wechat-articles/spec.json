@@ -1,0 +1,29 @@
+{
+  "id": "wechat_mp.accounts.articles.list",
+  "required": "id",
+  "single": false,
+  "fields": {
+    "id": {
+      "title": "Public ID",
+      "description": "Enter the public identifier as text, not a URL.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "tab": {
+      "title": "tab",
+      "description": "Select one of the supported values.",
+      "type": "string",
+      "enum": [
+        "articles",
+        "videos",
+        "images"
+      ]
+    },
+    "cursor": {
+      "title": "Cursor",
+      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  }
+}

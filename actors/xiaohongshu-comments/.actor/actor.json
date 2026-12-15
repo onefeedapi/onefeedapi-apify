@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-xiaohongshu-comments",
+  "title": "Xiaohongshu Comment Export",
+  "description": "Export a page of top-level public comments by note ID.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-wechat-articles",
+  "title": "WeChat Official Account Articles",
+  "description": "List public articles from one official account by its account ID.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}
