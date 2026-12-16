@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-youtube-search",
+  "title": "YouTube Video Search",
+  "description": "Find YouTube videos by keyword, relevance or popularity and publication period.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

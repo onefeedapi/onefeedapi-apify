@@ -1,0 +1,29 @@
+{
+  "id": "bilibili.videos.search",
+  "required": "query",
+  "single": false,
+  "fields": {
+    "query": {
+      "title": "query",
+      "description": "A keyword or short phrase to search for.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "sort": {
+      "title": "sort",
+      "description": "Select one of the supported values.",
+      "type": "string",
+      "enum": [
+        "relevance",
+        "latest",
+        "popular"
+      ]
+    },
+    "cursor": {
+      "title": "Cursor",
+      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  }
+}

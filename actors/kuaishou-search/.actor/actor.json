@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-kuaishou-search",
+  "title": "Kuaishou Video Search",
+  "description": "Search public Kuaishou videos by keyword, publication window and duration.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

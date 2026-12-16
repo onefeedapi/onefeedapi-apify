@@ -1,0 +1,49 @@
+{
+  "title": "Douyin Video Comments",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "description": "Preview checks pricing only. Live submits one metered request.",
+      "type": "string",
+      "enum": [
+        "preview",
+        "live"
+      ],
+      "default": "preview"
+    },
+    "id": {
+      "title": "Public ID",
+      "description": "Enter the public identifier as text, not a URL.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "cursor": {
+      "title": "Cursor",
+      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "apiKey": {
+      "title": "OneFeedAPI key",
+      "description": "Use a dedicated restricted key only for live queries.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxPrice": {
+      "title": "USD cap",
+      "description": "Maximum USD spend for this single request as a decimal string.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "requestId": {
+      "title": "Request ID",
+      "description": "Use a unique ID per page, 16 to 64 letters, digits or hyphens. Reuse only for an identical retry.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  },
+  "required": []
+}

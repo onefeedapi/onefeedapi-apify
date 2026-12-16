@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-wechat-channels",
+  "title": "WeChat Channels Video Search",
+  "description": "Find WeChat Channels videos by keyword with optional date and ordering filters.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-bilibili-search",
+  "title": "Bilibili Video Search",
+  "description": "Discover Bilibili videos for a topic and order results by relevance, popularity or recency.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

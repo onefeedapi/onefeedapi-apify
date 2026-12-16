@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-rednote-profile",
+  "title": "Xiaohongshu Public Profile",
+  "description": "Look up one public creator profile on Xiaohongshu by user ID.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

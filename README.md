@@ -1,6 +1,6 @@
 # OneFeedAPI Actors for Apify
 
-Five standalone Node.js projects for public social data. Source distribution only. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
+Fifteen standalone Node.js projects for public social data. Source distribution only. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
 
 | Actor | Live input | Result |
 |---|---|---|
@@ -9,6 +9,16 @@ Five standalone Node.js projects for public social data. Source distribution onl
 | [Douyin media](actors/douyin-media/) | video ID | Media metadata and links, not files |
 | [Douyin trends](actors/douyin-trends/) | optional board | One ranking |
 | [WeChat articles](actors/wechat-articles/) | public account ID | A page of articles |
+| [Douyin Video Comments](actors/douyin-comments/) | id | Export top-level comments for a public Douyin video by its video ID. |
+| [Douyin Video Details](actors/douyin-video/) | id | Read metadata and available engagement counts for one public Douyin video. |
+| [Xiaohongshu Public Profile](actors/rednote-profile/) | id | Look up one public creator profile on Xiaohongshu by user ID. |
+| [WeChat Channels Video Search](actors/wechat-channels/) | query | Find WeChat Channels videos by keyword with optional date and ordering filters. |
+| [Kuaishou Video Search](actors/kuaishou-search/) | query | Search public Kuaishou videos by keyword, publication window and duration. |
+| [Bilibili Video Search](actors/bilibili-search/) | query | Discover Bilibili videos for a topic and order results by relevance, popularity or recency. |
+| [Weibo Post Search](actors/weibo-search/) | query | Collect one page of public Weibo posts matching a keyword or brand. |
+| [TikTok Video Search](actors/tiktok-search/) | query | Find TikTok videos for a topic with optional publishing window and sort order. |
+| [YouTube Video Search](actors/youtube-search/) | query | Find YouTube videos by keyword, relevance or popularity and publication period. |
+| [Zhihu Question Answers](actors/zhihu-answers/) | id | Retrieve one page of public answers to a specific Zhihu question by ID. |
 
 ## Check the price first
 

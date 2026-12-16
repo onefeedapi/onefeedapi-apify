@@ -1,0 +1,13 @@
+{
+  "id": "xiaohongshu.users.get",
+  "required": "id",
+  "single": true,
+  "fields": {
+    "id": {
+      "title": "Public ID",
+      "description": "Enter the public identifier as text, not a URL.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  }
+}

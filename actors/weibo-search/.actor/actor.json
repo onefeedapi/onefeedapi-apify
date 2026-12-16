@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-weibo-search",
+  "title": "Weibo Post Search",
+  "description": "Collect one page of public Weibo posts matching a keyword or brand.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-douyin-video",
+  "title": "Douyin Video Details",
+  "description": "Read metadata and available engagement counts for one public Douyin video.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

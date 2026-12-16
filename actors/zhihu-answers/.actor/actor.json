@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-zhihu-answers",
+  "title": "Zhihu Question Answers",
+  "description": "Retrieve one page of public answers to a specific Zhihu question by ID.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-douyin-comments",
+  "title": "Douyin Video Comments",
+  "description": "Export top-level comments for a public Douyin video by its video ID.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

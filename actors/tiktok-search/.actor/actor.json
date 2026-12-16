@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onefeedapi-tiktok-search",
+  "title": "TikTok Video Search",
+  "description": "Find TikTok videos for a topic with optional publishing window and sort order.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}
