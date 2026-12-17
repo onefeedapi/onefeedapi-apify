@@ -27,3 +27,23 @@ for(const dir of readdirSync('actors')){
   let n=0;await assert.rejects(run(spec,live,async()=>{n++;throw Error(live.apiKey)}),e=>!e.message.includes(live.apiKey));assert.equal(n,1);
  });
 }
+
+test('all five public examples match their Actor schemas and requests', async () => {
+  const docs = readFileSync('README.md','utf8');
+  const names = ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','douyin-media','wechat-articles'];
+  const examples = [...docs.matchAll(/https:\/\/apify\.com\/onefeedapi\/([\w-]+)\) \| `(\{.*?\})`/g)];
+  assert.equal(examples.length,names.length);
+  for (const [i, [,slug,json]] of examples.entries()) {
+    const read = f=>JSON.parse(readFileSync('actors/'+names[i]+'/'+f));
+    assert.equal(slug,read('.actor/actor.json').title.toLowerCase().replaceAll(' ','-'));
+    const args = JSON.parse(json);
+    const input = {mode:'live',apiKey:'mock',maxPrice:'0.01',requestId:'example-0000000001',...args};
+    assert(new Ajv({strict:false}).validate(read('.actor/input.json'),input));
+    const spec = read('spec.json');
+    const result = await run(spec,input,async url=>{
+      assert.deepEqual(Object.fromEntries(url.searchParams),args);
+      return {ok:true,json:async()=>({code:'ok',data:spec.single?{item:{id:'1'}}:{items:[{id:'1'}]}})};
+    });
+    assert.equal(result.rows.length,1);
+  }
+});

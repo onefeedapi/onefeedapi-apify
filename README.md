@@ -1,6 +1,22 @@
 # OneFeedAPI Actors for Apify
 
-Fifteen standalone Node.js projects for public social data. Source distribution only. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
+Fifteen standalone Node.js projects for public social data. Five are available on Apify. All fifteen can be built from source. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
+
+## Open a public Actor
+
+Start with `{"mode":"preview"}` to see price and input requirements. For live data, add the fields below in the input form alongside the key, spending limit and request ID described below. Replace sample IDs with public identifiers you have permission to use.
+
+| Open in Apify | Example fields | How to use the output |
+| --- | --- | --- |
+| [RedNote note search](https://apify.com/onefeedapi/xiaohongshu-note-search) | `{"query":"commuter backpack","sort":"latest"}` | Compare titles and choose one note ID for comment analysis. |
+| [RedNote comments](https://apify.com/onefeedapi/xiaohongshu-comment-export) | `{"id":"NOTE_ID","sort":"popular"}` | Export top-level comments as CSV and group recurring questions. |
+| [Douyin trends](https://apify.com/onefeedapi/douyin-trends) | `{"board":"hot_search"}` | Save the ranking with its run time for a daily brief. |
+| [Douyin video links](https://apify.com/onefeedapi/douyin-video-media-links) | `{"id":"VIDEO_ID"}` | Inspect available media metadata. The Actor does not download files. |
+| [WeChat articles](https://apify.com/onefeedapi/wechat-official-account-articles) | `{"id":"PUBLIC_ACCOUNT_ID","tab":"articles"}` | Deduplicate article URLs before drafting a digest. |
+
+Use the default dataset for live rows. Check the OUTPUT record for counts and a next cursor when supported. Request another page only after checking the cost. Use the same filters, a new request ID and the returned cursor.
+
+## Source projects
 
 | Actor | Live input | Result |
 |---|---|---|
