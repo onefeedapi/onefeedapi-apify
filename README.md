@@ -61,3 +61,9 @@ Download the public catalog as JSON outside this repository. Edit the root sourc
 ## 中文说明
 
 默认预览仅查公开目录和价格。实时查询需自行配置受限密钥、单次美元限价及唯一请求编号。每次只取一页，不自动重试。抖音媒体工具只返回链接及元数据。请遵守平台规则并仅处理有权使用的数据。
+
+**[Apify 输入检查](https://onefeedapi.com/zh/guides/xiaohongshu-note-comments/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=field_note)**
+
+先核对 Actor 的输入示例。预览输出里的价格和参数不能当作采集结果，真实模式需要单独配置密钥。
+
+Look for data rows in the live dataset before exporting a spreadsheet.
