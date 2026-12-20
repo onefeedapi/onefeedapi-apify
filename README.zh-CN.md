@@ -1,0 +1,35 @@
+# Apify 小红书、抖音和微信数据工具
+
+[English](README.en.md) · [OneFeedAPI](README.md)
+
+先核对预览结果里的参数和费用，再决定是否取一页数据。预览不会在数据集中生成社媒记录。下表列出源码支持的接口，商店可直接打开的工具见原有发布清单。
+
+## 示例与结果核对
+
+在仓库根目录运行。
+```sh
+node check-example.mjs wechat-channels
+```
+命令在本地模拟一页搜索，预期路径为 /v1/wechat_channels/videos/search。把打印出的 Git 地址用于私有部署。托管可能产生平台费用。
+
+## 相关接口与参数
+
+- [B站视频搜索 · bilibili-search](https://onefeedapi.com/zh/apis/bilibili/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [抖音视频评论 · douyin-comments](https://onefeedapi.com/zh/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [抖音无水印视频和图片下载地址 · douyin-media](https://onefeedapi.com/zh/apis/douyin/videos/media/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [抖音热榜 · douyin-trends](https://onefeedapi.com/zh/apis/douyin/trends/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [抖音视频详情 · douyin-video](https://onefeedapi.com/zh/apis/douyin/videos/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [快手视频搜索 · kuaishou-search](https://onefeedapi.com/zh/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [小红书用户资料 · rednote-profile](https://onefeedapi.com/zh/apis/xiaohongshu/users/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [TikTok 视频搜索 · tiktok-search](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [微信公众号文章列表 · wechat-articles](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [微信搜一搜视频号视频搜索 · wechat-channels](https://onefeedapi.com/zh/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [微博实时搜索 · weibo-search](https://onefeedapi.com/zh/apis/weibo/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [小红书笔记评论 · xiaohongshu-comments](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [小红书笔记搜索 · xiaohongshu-search](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [YouTube 视频搜索 · youtube-search](https://onefeedapi.com/zh/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+- [知乎问题回答 · zhihu-answers](https://onefeedapi.com/zh/apis/zhihu/questions/answers/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh)
+
+仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。 Apify 的计算和存储费用另计。
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_zh)

@@ -1,4 +1,35 @@
-# OneFeedAPI Actors for Apify
+# Apify 小红书、抖音和微信数据工具 · Apify Actors for RedNote, Douyin and WeChat
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=readme_en)
+
+先核对预览结果里的参数和费用，再决定是否取一页数据。预览不会在数据集中生成社媒记录。下表列出源码支持的接口，商店可直接打开的工具见原有发布清单。
+
+Check the preview summary before buying a page. An empty dataset is expected in preview mode. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.
+
+<details>
+<summary>按功能查看接口文档 · Endpoint reference</summary>
+
+| 中文接口文档 | API reference |
+|---|---|
+| [B站视频搜索 · bilibili-search](https://onefeedapi.com/zh/apis/bilibili/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Bilibili video search · bilibili-search](https://onefeedapi.com/apis/bilibili/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [抖音视频评论 · douyin-comments](https://onefeedapi.com/zh/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Douyin video comments · douyin-comments](https://onefeedapi.com/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [抖音无水印视频和图片下载地址 · douyin-media](https://onefeedapi.com/zh/apis/douyin/videos/media/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Douyin video downloader, no watermark · douyin-media](https://onefeedapi.com/apis/douyin/videos/media/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [抖音热榜 · douyin-trends](https://onefeedapi.com/zh/apis/douyin/trends/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Douyin hot search board · douyin-trends](https://onefeedapi.com/apis/douyin/trends/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [抖音视频详情 · douyin-video](https://onefeedapi.com/zh/apis/douyin/videos/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Douyin video detail · douyin-video](https://onefeedapi.com/apis/douyin/videos/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [快手视频搜索 · kuaishou-search](https://onefeedapi.com/zh/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Kuaishou video search · kuaishou-search](https://onefeedapi.com/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [小红书用户资料 · rednote-profile](https://onefeedapi.com/zh/apis/xiaohongshu/users/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Xiaohongshu user profile · rednote-profile](https://onefeedapi.com/apis/xiaohongshu/users/get/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [TikTok 视频搜索 · tiktok-search](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [TikTok video search · tiktok-search](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [微信公众号文章列表 · wechat-articles](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [WeChat Official Account articles · wechat-articles](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [微信搜一搜视频号视频搜索 · wechat-channels](https://onefeedapi.com/zh/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [WeChat Channels video search · wechat-channels](https://onefeedapi.com/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [微博实时搜索 · weibo-search](https://onefeedapi.com/zh/apis/weibo/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Weibo realtime search · weibo-search](https://onefeedapi.com/apis/weibo/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [小红书笔记评论 · xiaohongshu-comments](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Xiaohongshu note comments · xiaohongshu-comments](https://onefeedapi.com/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [小红书笔记搜索 · xiaohongshu-search](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Xiaohongshu note search · xiaohongshu-search](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [YouTube 视频搜索 · youtube-search](https://onefeedapi.com/zh/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [YouTube video search · youtube-search](https://onefeedapi.com/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+| [知乎问题回答 · zhihu-answers](https://onefeedapi.com/zh/apis/zhihu/questions/answers/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_zh) | [Zhihu question answers · zhihu-answers](https://onefeedapi.com/apis/zhihu/questions/answers/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en) |
+
+</details>
 
 Fifteen standalone Node.js projects for public social data. Five are available on Apify. All fifteen can be built from source. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
 
