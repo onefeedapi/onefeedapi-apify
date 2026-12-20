@@ -2,6 +2,8 @@
 
 Fifteen standalone Node.js projects for public social data. Five are available on Apify. All fifteen can be built from source. Each folder contains its own Dockerfile, Actor definition, schemas and locked dependencies. These tools are maintained by OneFeedAPI.
 
+[10 个可自行部署的工具 · Self-hosted options](#self-hosting) · [Offline examples](examples.json)
+
 ## Open a public Actor
 
 Start with `{"mode":"preview"}` to see price and input requirements. For live data, add the fields below in the input form alongside the key, spending limit and request ID described below. Replace sample IDs with public identifiers you have permission to use.
@@ -30,6 +32,32 @@ Download one workflow below, import the YAML as a Dify DSL and leave `payload` b
 在 Dify 导入 DSL，留空运行，确认 `demo` 为 true。再从 Apify 已有的 Dataset 导出 JSON 数组，或使用 OneFeedAPI 已保存的 data.items 响应。粘贴脱敏内容到 payload，避免使用包含密钥、用户身份或私人链接的原始数据。云工作区可能保存运行记录。预览模式的 OUTPUT 只有价格信息，无法用于分析。
 
 问句模板读取 text 或 content，对中英文问号和常用疑问词做规则匹配。含义相近而措辞不同的提问会分开计数。阅读清单读取 title 和 url、link 或 article_url，只保留 mp.weixin.qq.com 的文章链接。结果最多显示 15 项，不会自动翻页。两份模板都不会打开链接。
+
+## Self-hosting
+
+These ten projects are available as source. Clone this repository and run the following with Node.js 22 or later from the repository root. The command checks local input handling against a mock response and prints the Git source URL for the selected Actor. No dependencies, credentials or network requests are needed for this check.
+
+```sh
+node check-example.mjs wechat-channels
+node check-example.mjs wechat-channels '{"query":"城市骑行","sort":"popular"}'
+```
+
+在 Apify 创建自己的私有 Actor，选择 Git 源，粘贴命令输出的完整地址，保留末尾的子目录。构建后用 `{}` 预览价格。下表只列查询字段，实时运行前请替换占位 ID，并按上文配置限价、请求编号和加密密钥。离线检查不核验 ID 是否存在。请勿在命令行输入密钥。
+
+In Apify, create a private Actor from the printed Git source, including the subdirectory. Build and preview with `{}`. Hosting may incur charges. For live runs replace placeholder IDs, then use the encrypted key field and spending controls above.
+
+| Project | Query fields | Research tip |
+| --- | --- | --- |
+| [wechat-channels](actors/wechat-channels/) | `{"query": "城市骑行", "sort": "latest", "published_within": "week"}` | 视频号搜索 · Compare recent cycling videos within a week. Keep the query and time window fixed when paging. |
+| [douyin-comments](actors/douyin-comments/) | `{"id": "VIDEO_ID"}` | 抖音评论 · Start with a public video ID. Keep top-level responses separate from nested replies. |
+| [rednote-profile](actors/rednote-profile/) | `{"id": "CREATOR_ID"}` | 小红书主页 · Supply the creator ID from a note. A note ID identifies a different resource. |
+| [bilibili-search](actors/bilibili-search/) | `{"query": "相机实测", "sort": "popular"}` | B 站视频 · Compare popular reviews with a second search sorted by latest. The rankings answer different questions. |
+| [kuaishou-search](actors/kuaishou-search/) | `{"query": "家常菜", "duration": "1_to_5_min", "published_within": "month"}` | 快手视频 · Limit recipe research to clips between one and five minutes from the last month. |
+| [weibo-search](actors/weibo-search/) | `{"query": "城市马拉松"}` | 微博帖子 · Preserve the original event wording for each page to avoid mixing different races. |
+| [douyin-video](actors/douyin-video/) | `{"id": "VIDEO_ID"}` | 抖音详情 · Save the retrieval time with engagement counts before comparing snapshots of the same video. |
+| [zhihu-answers](actors/zhihu-answers/) | `{"id": "QUESTION_ID"}` | 知乎回答 · Use a question ID from the question URL and deduplicate answer IDs when combining pages. |
+| [tiktok-search](actors/tiktok-search/) | `{"query": "desk setup", "sort": "latest", "published_within": "week"}` | TikTok 搜索 · Collect recent desk setup examples. A one-week filter will move between runs. |
+| [youtube-search](actors/youtube-search/) | `{"query": "mirrorless camera review", "sort": "relevance", "published_within": "year"}` | YouTube 搜索 · Start with relevance for a narrow camera topic and use a one-year window to exclude older models. |
 
 ## Source projects
 

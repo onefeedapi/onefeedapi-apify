@@ -47,3 +47,19 @@ test('all five public examples match their Actor schemas and requests', async ()
     assert.equal(result.rows.length,1);
   }
 });
+
+import {execFileSync} from 'node:child_process';
+const examples=JSON.parse(readFileSync('examples.json'));
+for(const [name,args] of Object.entries(examples)){
+  test(name+' standalone offline input',()=>{
+    const schema=JSON.parse(readFileSync('actors/'+name+'/.actor/input.json'));
+    assert(new Ajv({strict:false}).validate(schema,args));
+    const result=execFileSync(process.execPath,['check-example.mjs',name],{encoding:'utf8'});
+    assert(result.includes('#main:actors/'+name));
+  });
+}
+test('offline input rejects billing fields, invalid filters and missing keywords',()=>{
+  for(const input of [{query:'test',apiKey:'mock'},{query:'test',sort:'invalid'},{}]){
+    assert.throws(()=>execFileSync(process.execPath,['check-example.mjs','wechat-channels',JSON.stringify(input)],{stdio:'ignore'}));
+  }
+});

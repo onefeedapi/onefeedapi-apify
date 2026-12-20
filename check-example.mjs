@@ -1,0 +1,21 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const examples=JSON.parse(readFileSync(new URL('./examples.json',import.meta.url)));
+const [name, override]=process.argv.slice(2);
+if(!Object.hasOwn(examples,name)) throw Error('Choose '+Object.keys(examples).join(', '));
+const args=override===undefined?examples[name]:JSON.parse(override);
+assert(args && typeof args==='object' && !Array.isArray(args));
+const root=new URL('./actors/'+name+'/',import.meta.url);
+const spec=JSON.parse(readFileSync(new URL('spec.json',root)));
+for (const key of Object.keys(args)) assert(Object.hasOwn(spec.fields,key),'Use query fields only. Omit credentials and billing settings.');
+const {run}=await import(new URL('core.mjs',root));
+let calls=0;
+await run(spec,{...args,mode:'live',apiKey:'mock',maxPrice:'1',requestId:'offline-example-001'},async url=>{
+  calls++;
+  assert.equal(url.pathname,'/v1/'+spec.id.replaceAll('.','/'));
+  console.log('Offline simulation / 离线模拟',url.pathname,Object.fromEntries(url.searchParams));
+  const item={id:'simulated'};
+  return {ok:true,json:async()=>({code:'ok',data:spec.single?{item}:{items:[item]}})};
+});
+assert.equal(calls,1);
+console.log('Git source: https://github.com/onefeedapi/onefeedapi-apify.git#main:actors/'+name);

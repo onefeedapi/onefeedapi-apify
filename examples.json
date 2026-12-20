@@ -1,0 +1,12 @@
+{
+  "wechat-channels": {"query":"城市骑行","sort":"latest","published_within":"week"},
+  "douyin-comments": {"id":"VIDEO_ID"},
+  "rednote-profile": {"id":"CREATOR_ID"},
+  "bilibili-search": {"query":"相机实测","sort":"popular"},
+  "kuaishou-search": {"query":"家常菜","duration":"1_to_5_min","published_within":"month"},
+  "weibo-search": {"query":"城市马拉松"},
+  "douyin-video": {"id":"VIDEO_ID"},
+  "zhihu-answers": {"id":"QUESTION_ID"},
+  "tiktok-search": {"query":"desk setup","sort":"latest","published_within":"week"},
+  "youtube-search": {"query":"mirrorless camera review","sort":"relevance","published_within":"year"}
+}
