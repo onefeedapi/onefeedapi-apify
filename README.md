@@ -35,6 +35,18 @@ Fifteen standalone Node.js projects for public social data. Five are available o
 
 [10 个可自行部署的工具 · Self-hosted options](#self-hosting) · [Offline examples](examples.json)
 
+## Apify billing support
+
+The five public projects support an optional `apify` mode. Check the Actor's Pricing tab before use. Until result billing is enabled, only preview and personal-key live runs are available. No key or request ID is needed in Apify mode. Choose `live` to use your own key instead. Never put credentials in a query.
+
+| Tool | USD per successful result event |
+|---|---|
+| RedNote search, RedNote comments, WeChat article list | $0.03 per non-empty page |
+| Douyin trends | $0.003 per non-empty page |
+| Douyin media links | $0.0075 per video |
+
+Apify free plans share three sample requests per account per day across the five tools, subject to capacity. Samples are limited to the first page and 20 rows. The event price is the same for smaller pages. No result fee applies to failed or empty lookups. The default remains `preview`.
+
 ## Open a public Actor
 
 Start with `{"mode":"preview"}` to see price and input requirements. For live data, add the fields below in the input form alongside the key, spending limit and request ID described below. Replace sample IDs with public identifiers you have permission to use.

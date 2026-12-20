@@ -30,6 +30,12 @@ The local simulation prints /v1/wechat_channels/videos/search and a Git source U
 - [YouTube video search · youtube-search](https://onefeedapi.com/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en)
 - [Zhihu question answers · zhihu-answers](https://onefeedapi.com/apis/zhihu/questions/answers/list/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=reference_en)
 
-Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page. Apify compute and storage are billed separately.
+Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page. Review the Store pricing tab for platform fees.
 
 [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_en)
+
+## Apify billing
+
+Check the Store pricing tab for the result event before selecting `apify`. A non-empty page costs $0.03 for RedNote search, RedNote comments or WeChat articles, and $0.003 for Douyin trends. Douyin media costs $0.0075 per successful lookup. Failed and empty lookups have no result fee. Free plans use Apify credits and share three first-page attempts per day across the five tools, up to 20 rows per attempt, subject to capacity. Results can be cached for a minute. Each new run is a separate purchase.
+
+Use `live` for your own key and OneFeedAPI account billing. Default `preview` shows OneFeedAPI catalog rates, not Apify event prices.

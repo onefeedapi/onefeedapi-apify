@@ -33,3 +33,9 @@ node check-example.mjs wechat-channels
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。 Apify 的计算和存储费用另计。
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify&utm_content=guide_zh)
+
+## Apify 账户结算
+
+仅在商店定价页显示结果事件并开通后使用 `apify` 模式。小红书搜索、评论和公众号列表每个非空页 $0.03，抖音热榜每个非空页 $0.003，抖音视频链接每条 $0.0075。查询失败或空结果不收结果费。免费套餐每天共享 3 次首页体验，每次最多 20 条，仍计入 Apify 额度，受当日容量限制。相同查询在一分钟内可能复用数据，另开运行会重新计费。
+
+使用个人 Key 时选择 `live`，沿用官网计费。默认 `preview` 只查官网定价，不代表 Apify 结果费。

@@ -5,13 +5,19 @@
   "properties": {
     "mode": {
       "title": "Mode",
-      "description": "Preview checks pricing only. Live submits one metered request.",
+      "description": "Preview never requests live data. Apify mode requires active result pricing, $0.03 per non-empty page. Live uses your own OneFeedAPI credits.",
       "type": "string",
       "enum": [
         "preview",
+        "apify",
         "live"
       ],
-      "default": "preview"
+      "default": "preview",
+      "enumTitles": [
+        "Preview prices",
+        "Pay via Apify (when enabled)",
+        "Live with your own OneFeedAPI key"
+      ]
     },
     "id": {
       "title": "Public ID",
@@ -30,7 +36,7 @@
     },
     "cursor": {
       "title": "Cursor",
-      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "description": "Paid plans can continue with nextCursor. Keep filters unchanged. In live mode, use a new request ID.",
       "type": "string",
       "editor": "textfield"
     },

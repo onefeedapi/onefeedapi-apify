@@ -5,13 +5,19 @@
   "properties": {
     "mode": {
       "title": "Mode",
-      "description": "Preview checks pricing only. Live submits one metered request.",
+      "description": "Preview never requests live data. Apify mode requires active result pricing, $0.003 per non-empty page. Live uses your own OneFeedAPI credits.",
       "type": "string",
       "enum": [
         "preview",
+        "apify",
         "live"
       ],
-      "default": "preview"
+      "default": "preview",
+      "enumTitles": [
+        "Preview prices",
+        "Pay via Apify (when enabled)",
+        "Live with your own OneFeedAPI key"
+      ]
     },
     "board": {
       "title": "board",

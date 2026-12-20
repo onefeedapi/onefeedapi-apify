@@ -1,9 +1,11 @@
 import {Actor} from 'apify';
 import {readFileSync} from 'node:fs';
 import {run} from './core.mjs';
+import {nativeRun} from './native.mjs';
 const spec=JSON.parse(readFileSync('spec.json','utf8'));
 await Actor.main(async()=>{
-  const {rows,summary}=await run(spec,await Actor.getInput()??{});
+  const input=await Actor.getInput()??{};
+  const {rows,summary}=input.mode==='apify'?await nativeRun(spec,input,Actor):await run(spec,input);
   if(rows.length)await Actor.pushData(rows);
   await Actor.setValue('OUTPUT',summary);
 });
