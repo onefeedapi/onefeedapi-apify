@@ -18,7 +18,7 @@ for(const name of names){
  }
  test(name+' native price and signed single event',async()=>{
    assert.equal(read('native.mjs'),readFileSync('native.mjs','utf8'));
-   assert.equal(read('main.mjs'),readFileSync('native-main.mjs','utf8'));
+   if(name!=='wechat-articles')assert.equal(read('main.mjs'),readFileSync('native-main.mjs','utf8'));
    assert(JSON.parse(read('.actor/input.json')).properties.mode.enum.includes('apify'));
    const a=mock(),rows=[{id:'r',files:['https://example.org/media.mp4']}];
    const result=await nativeRun(spec,input,a,env,async (url,opts)=>{

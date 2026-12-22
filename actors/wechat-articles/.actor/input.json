@@ -19,6 +19,38 @@
         "Live with your own OneFeedAPI key"
       ]
     },
+    "query": {
+      "title": "Search keyword · 文章关键词",
+      "description": "Choose one input only: query, id or url. Searches articles only.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "url": {
+      "title": "Article URL · 正文链接",
+      "description": "Public HTTPS mp.weixin.qq.com/s link for one article. No cursor.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "sort": {
+      "title": "Keyword order",
+      "description": "Only for keyword search.",
+      "type": "string",
+      "enum": [
+        "relevance",
+        "latest",
+        "popular"
+      ]
+    },
+    "published_within": {
+      "title": "Keyword time window",
+      "description": "Only for keyword search.",
+      "type": "string",
+      "enum": [
+        "day",
+        "week",
+        "half_year"
+      ]
+    },
     "id": {
       "title": "Public ID",
       "description": "Enter the public identifier as text, not a URL.",
@@ -27,7 +59,7 @@
     },
     "tab": {
       "title": "tab",
-      "description": "Select one of the supported values.",
+      "description": "Only with account id. Leave blank for keyword or URL.",
       "type": "string",
       "enum": [
         "articles",

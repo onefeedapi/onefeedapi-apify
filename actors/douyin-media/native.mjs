@@ -1,6 +1,8 @@
 import {createHmac} from 'node:crypto';
 
 export const offers = {
+  'wechat.posts.search': ['S0omo5ajw8K4anhTx',0.03],
+  'wechat_mp.articles.get': ['S0omo5ajw8K4anhTx',0.03],
   'wechat_mp.accounts.articles.list': ['S0omo5ajw8K4anhTx',0.03],
   'xiaohongshu.notes.search': ['bYn3plMwsQDAHIKqm',0.03],
   'xiaohongshu.notes.comments.list': ['DQQ5O4kdh7cJdMWRT',0.03],
@@ -47,7 +49,9 @@ export async function nativeRun(spec,input,actorSdk,env=process.env,request=fetc
   if(!res.ok)throw Error('Lookup unavailable. No result fee.');
   const {rows,nextCursor}=await res.json();
   if(!Array.isArray(rows)||rows.some(x=>!x||typeof x!=='object'||Array.isArray(x)||!nonempty(x))||
-    (spec.single&&(rows.length!==1||!mediaUrl(rows[0])))||(!paid&&rows.length>20))
+    (spec.single&&(spec.id==='wechat_mp.articles.get'
+      ? rows.length>1 || (rows.length===1 && !String(rows[0].text??'').trim())
+      : rows.length!==1||!mediaUrl(rows[0])))||(!paid&&rows.length>20))
     throw Error('No valid page. No result fee.');
   if(rows.length){
     const result=await actorSdk.charge({eventName,count:1,idempotencyKey:'page-'+run});

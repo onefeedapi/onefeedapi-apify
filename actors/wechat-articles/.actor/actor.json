@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "onefeedapi-wechat-articles",
   "title": "WeChat Official Account Articles",
-  "description": "List public articles from one official account by its account ID.",
+  "description": "Search WeChat articles by keyword, list posts by account ID or read a public article URL. One request per run.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

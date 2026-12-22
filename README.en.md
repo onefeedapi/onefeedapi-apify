@@ -1,5 +1,7 @@
 # Apify Actors for RedNote, Douyin and WeChat
 
+[微信公众号关键词搜索、按账号列文、读取单篇全文 · WeChat search, archive and full text](actors/wechat-articles/README.md)
+
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
 Check the preview summary before buying a page. An empty dataset is expected in preview mode. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.

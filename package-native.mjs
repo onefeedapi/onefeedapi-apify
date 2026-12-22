@@ -31,3 +31,5 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
   ].map(s=>s.trimEnd()).join('\n');
   writeFileSync(dir+'README.md',doc.replace('## Live run',()=>text+'## Live run'));
 }
+
+await import('./upgrade.mjs');

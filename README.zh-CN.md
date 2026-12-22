@@ -1,5 +1,7 @@
 # Apify 小红书、抖音和微信数据工具
 
+[微信公众号关键词搜索、按账号列文、读取单篇全文 · WeChat search, archive and full text](actors/wechat-articles/README.md)
+
 [English](README.en.md) · [OneFeedAPI](README.md)
 
 先核对预览结果里的参数和费用，再决定是否取一页数据。预览不会在数据集中生成社媒记录。下表列出源码支持的接口，商店可直接打开的工具见原有发布清单。
