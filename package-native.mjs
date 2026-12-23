@@ -9,8 +9,8 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
   const unit=spec.single?'video media result':'non-empty page';
   const mode=schema.properties.mode;
   mode.enum=['preview','apify','live'];
-  mode.enumTitles=['Preview prices','Pay via Apify (when enabled)','Live with your own OneFeedAPI key'];
-  mode.description='Preview never requests live data. Apify mode requires active result pricing, $'+price+' per '+unit+'. Live uses your own OneFeedAPI credits.';
+  mode.enumTitles=['Preview prices','Pay via Apify · No API key','Live with your own OneFeedAPI key'];
+  mode.description='Preview never requests live data. Apify mode uses Apify credits, $'+price+' per '+unit+'. Live uses your own OneFeedAPI credits.';
   if(schema.properties.cursor)schema.properties.cursor.description='Paid plans can continue with nextCursor. Keep filters unchanged. In live mode, use a new request ID.';
   writeFileSync(dir+'.actor/input.json',JSON.stringify(schema,null,2)+'\n');
   copyFileSync('native-main.mjs',dir+'main.mjs');
@@ -20,11 +20,11 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
   const text=[
     '## Apify billing',
     '',
-    'Use this mode only once the Pricing tab lists the result event. Otherwise use preview or your own key. Choose **apify**, '+(spec.required?'enter **'+spec.required+'**, ':'choose a board, ')+'and leave the three live billing fields empty. One successful '+unit+' costs **$'+price+'**. No result fee on empty or failed lookups. A run fetches at most one page. A new run is a separate purchase, even for a repeated query.',
+    'Pay with Apify credits without a OneFeedAPI key. Choose **apify**, '+(spec.required?'enter **'+spec.required+'**, ':'choose a board, ')+'and leave the three live billing fields empty. One successful '+unit+' costs **$'+price+'**. No result fee on empty or failed lookups. A run fetches at most one page. A new run is a separate purchase, even for a repeated query.',
     '',
     'Free Apify accounts can request up to three samples per day across these five tools, subject to shared capacity. '+(spec.single?'One result per lookup.':'Samples contain at most 20 first-page rows without a cursor. The same event price applies even to a single row.')+' Apify credits are used. Limits reset at midnight UTC+8. '+(spec.single?'':'Identical first-page queries by the same account may reuse data for up to one minute. '),
     '',
-    '查询前请核对 Apify 定价页是否已启用结果计费。每次成功返回'+(spec.single?'视频媒体链接':'非空页')+'收取 $'+price+'，空结果和查询失败不收结果费。自带 Key 请使用 live 模式。',
+    '选择 apify，无需填写 OneFeedAPI Key。每次成功返回'+(spec.single?'视频媒体链接':'非空页')+'收取 $'+price+'，空结果和查询失败不收结果费。自带 Key 请使用 live 模式。',
     '',
     'Apify mode sends query parameters, account and run identifiers and plan status to OneFeedAPI for fulfillment and quota checks. Only use public content you are authorized to access.',
     '',''

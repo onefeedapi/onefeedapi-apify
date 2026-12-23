@@ -1,5 +1,7 @@
 # Apify Actors for RedNote, Douyin and WeChat
 
+[微信公众号搜索 · WeChat article search](https://apify.com/onefeedapi/wechat-official-account-articles) — `{"mode":"apify","query":"咖啡节"}` · $0.03 per non-empty page, no OneFeedAPI key. 默认预览不查数据，选 apify 后按非空页计费。
+
 [微信公众号关键词搜索、按账号列文、读取单篇全文 · WeChat search, archive and full text](actors/wechat-articles/README.md)
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)

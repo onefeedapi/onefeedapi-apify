@@ -1,5 +1,7 @@
 # Apify 小红书、抖音和微信数据工具 · Apify Actors for RedNote, Douyin and WeChat
 
+[微信公众号搜索 · WeChat article search](https://apify.com/onefeedapi/wechat-official-account-articles) — `{"mode":"apify","query":"咖啡节"}` · $0.03 per non-empty page, no OneFeedAPI key. 默认预览不查数据，选 apify 后按非空页计费。
+
 [微信公众号关键词搜索、按账号列文、读取单篇全文 · WeChat search, archive and full text](actors/wechat-articles/README.md)
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
@@ -39,7 +41,7 @@ Fifteen standalone Node.js projects for public social data. Five are available o
 
 ## Apify billing support
 
-The five public projects support an optional `apify` mode. Check the Actor's Pricing tab before use. Until result billing is enabled, only preview and personal-key live runs are available. No key or request ID is needed in Apify mode. Choose `live` to use your own key instead. Never put credentials in a query.
+The five public projects support an optional `apify` mode. Check the Actor's Pricing tab before use. No key or request ID is needed in Apify mode. Choose `live` to use your own key instead. Never put credentials in a query.
 
 | Tool | USD per successful result event |
 |---|---|
