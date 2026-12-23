@@ -29,3 +29,5 @@ Live rows go to the default dataset. OUTPUT contains a summary and nextCursor wh
 ## Usage limits
 
 Live mode uses your existing OneFeedAPI account credits. The USD limit applies to the data request only. It does not cap Apify charges. This independent integration is maintained by OneFeedAPI.
+
+[API reference · xiaohongshu.notes.comments.list](https://onefeedapi.com/apis/xiaohongshu/notes/comments/list/)

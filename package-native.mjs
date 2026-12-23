@@ -29,7 +29,13 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
     'Apify mode sends query parameters, account and run identifiers and plan status to OneFeedAPI for fulfillment and quota checks. Only use public content you are authorized to access.',
     '',''
   ].map(s=>s.trimEnd()).join('\n');
-  writeFileSync(dir+'README.md',doc.replace('## Live run',()=>text+'## Live run'));
+  let output=doc.replace('## Live run',()=>text+'## Live run');
+  // The WeChat guide links each of its three operations separately.
+  if(name!=='wechat-articles'){
+    const url='https://onefeedapi.com/apis/'+spec.id.replaceAll('.','/')+'/';
+    if(!output.includes(url)) output=output.trimEnd()+'\n\n[API reference · '+spec.id+']('+url+')\n';
+  }
+  writeFileSync(dir+'README.md',output);
 }
 
 await import('./upgrade.mjs');
