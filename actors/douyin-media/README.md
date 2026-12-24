@@ -18,7 +18,7 @@ Apify mode sends query parameters, account and run identifiers and plan status t
 
 ## Live run
 
-Select live, supply your own restricted OneFeedAPI key in the encrypted field, a positive maxPrice in USD and a unique requestId. Required input: id (string). Use public data only. One run makes at most one live request, without automatic retries. Empty results and some errors may incur a charge. Review usage before retrying.
+Select live, supply your own restricted OneFeedAPI key in the encrypted field, a positive maxPrice in USD and a unique requestId. Required input: id (string). Use public data only. One run makes at most one live request, without automatic retries. Successful empty pages may use credits. Failed requests are free. Review usage before retrying.
 
 - **id** — Enter the public identifier as text, not a URL.
 

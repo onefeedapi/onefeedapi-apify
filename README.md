@@ -140,7 +140,7 @@ cat storage/key_value_stores/default/OUTPUT.json
 
 With no input, the Actor reads the [public catalog](https://onefeedapi.com/v1/catalog). Preview requires no key and spends no OneFeedAPI credits. Apify may charge for compute and storage.
 
-For live data select live, provide a restricted key using the encrypted input field and specify a maximum USD price and a unique request ID. Use one run per page. An empty page or an error can incur charges. Never put credentials in source files, URLs, or public datasets.
+For live data select live, provide a restricted key using the encrypted input field and specify a maximum USD price and a unique request ID. Use one run per page. Successful empty pages may use credits. Failed requests are free. Never put credentials in source files, URLs, or public datasets.
 
 [API documentation](https://onefeedapi.com/docs/) · [Pricing](https://onefeedapi.com/pricing/) · [Contact](mailto:support@onefeedapi.com)
 
