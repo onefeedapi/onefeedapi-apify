@@ -10,7 +10,7 @@
 
 先核对预览结果里的参数和费用，再决定是否取一页数据。预览不会在数据集中生成社媒记录。下表列出源码支持的接口，商店可直接打开的工具见原有发布清单。
 
-Check the preview summary before buying a page. An empty dataset is expected in preview mode. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.
+Check the preview summary before buying a page. The five Store Actors export a price_preview row with zero content rows. Exclude that row when importing articles. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.
 
 <details>
 <summary>按功能查看接口文档 · Endpoint reference</summary>

@@ -22,6 +22,14 @@ Choose **one** starting point. Search returns article links, not the bodies of e
 
 **先搜再读**。想了解“咖啡节”最近一周的报道，用 query 搜索，再挑一条链接用 url 读正文。已知公众号原始 ID 则直接用 id。三种输入互斥。下一页保留原筛选项并传入 OUTPUT 的 nextCursor，仅 live 模式翻页需要新的 requestId。若没有游标就停止。不要提交登录链接、Cookie 或私人凭据。
 
-Preview is the default. It returns a catalog quote in OUTPUT, not a dataset. For live data, select **live**, set a restricted OneFeedAPI key in the secret field, a USD cap and a unique 16–64 character request ID. The separate apify mode uses Apify billing. Never put keys in shared examples.
+Preview is the default. OUTPUT holds the API quote. Dataset contains a single `price_preview` row with a zero result fee. For a keyword quote try `{"mode":"preview","query":"咖啡节"}`. Compare `apifyResultUSD` with the separate key-based price before choosing a mode.
+
+**如何检查导出结果**。预览行的 `contentRows` 为 0。正式搜索后，按原文链接去重，保留同题但来自不同公众号的报道。若只需要一篇正文，请把选中的公开链接替换到下面的示例里，移除原来的关键词和排序条件。
+
+```json
+{"mode":"apify","url":"https://mp.weixin.qq.com/s/REPLACE_WITH_PUBLIC_ARTICLE"}
+```
+
+For a second search page, reuse the keyword and filters and pass the returned cursor. A full-text lookup accepts a single public URL without a cursor. Stop if the list has no next cursor. For live data, select **live**, set a restricted OneFeedAPI key in the secret field, a USD cap and a unique 16–64 character request ID. The separate apify mode uses Apify billing. Never put keys in shared examples.
 
 [Keyword search](https://onefeedapi.com/apis/wechat/posts/search/) · [Publisher archive](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/) · [Article text](https://onefeedapi.com/apis/wechat_mp/articles/get/) · [Get a key](https://onefeedapi.com/console/?utm_source=apify&utm_campaign=onefeedapi-apify)

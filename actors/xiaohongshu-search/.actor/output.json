@@ -9,7 +9,7 @@
     },
     "items": {
       "type": "string",
-      "title": "Live results",
+      "title": "Price preview or live results",
       "template": "{{links.apiDefaultDatasetUrl}}/items"
     }
   }

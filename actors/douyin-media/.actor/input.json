@@ -14,10 +14,11 @@
       ],
       "default": "preview",
       "enumTitles": [
-        "Preview prices",
+        "Preview · Export price and input requirements only",
         "Pay via Apify · No API key",
         "Live with your own OneFeedAPI key"
-      ]
+      ],
+      "prefill": "preview"
     },
     "id": {
       "title": "Public ID",

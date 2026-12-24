@@ -4,7 +4,7 @@ Resolve a public video ID to media metadata and links. Only use content you have
 
 ## Preview without credentials
 
-Run with {}. The Actor reads the OneFeedAPI public catalog and writes the price and parameter names to OUTPUT. Preview does not retrieve social content. Apify compute and storage may still cost money.
+Run with `{}`. Dataset contains one `price_preview` row. Its `apifyResultUSD` is the event rate for a future purchase. Filter out preview rows before importing content. The Actor reads the OneFeedAPI public catalog and writes the price and parameter names to OUTPUT. Preview does not retrieve social content. Apify compute and storage may still cost money.
 
 ## Apify billing
 

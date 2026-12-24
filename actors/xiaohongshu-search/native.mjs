@@ -59,3 +59,18 @@ export async function nativeRun(spec,input,actorSdk,env=process.env,request=fetc
   }
   return {rows,summary:{mode,capability:spec.id,count:rows.length,priceUSD:rows.length?price:0,nextCursor:paid?nextCursor??null:null}};
 }
+
+// A quote is an exportable cost estimate, never a paid content event.
+export function quoteRow(spec, summary) {
+  const offer = offers[spec.id];
+  if (!offer || summary.mode !== 'preview' || summary.capability !== spec.id)
+    throw Error('No matching preview quote');
+  return {
+    recordType: 'price_preview', mode: 'preview', capability: spec.id,
+    resultFeeUSD: 0, contentRows: 0,
+    apifyResultUSD: offer[1], unit: spec.single ? 'non-empty result' : 'non-empty page',
+    oneFeedApiPriceUSD: summary.priceUSD, oneFeedApiMaxUSD: summary.maxChargeUSD,
+    requiredField: spec.required || null, acceptedFields: summary.parameters,
+    nextStep: 'For data choose apify and confirm the run budget. Use live only with your own key.',
+  };
+}

@@ -6,7 +6,7 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
-Check the preview summary before buying a page. An empty dataset is expected in preview mode. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.
+Check the preview summary before buying a page. The five Store Actors export a price_preview row with zero content rows. Exclude that row when importing articles. The reference covers all source projects. Only the entries under Open a public Actor are live Store links.
 
 ## Try the example and check the result
 

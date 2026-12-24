@@ -46,3 +46,27 @@ for(const name of names){
    await assert.rejects(nativeRun(spec,input,mock({confirmed:0}),env,async()=>Response.json({rows:[{url:'https://example.org/file'}]})),/not confirmed/);
  });
 }
+
+for (const name of names) test(name+' exports a catalog quote without disclosing input or buying data',async()=>{
+  const root='./actors/'+name+'/';
+  const {quoteRow}=await import(root+'native.mjs');
+  const {run}=await import(root+'core.mjs');
+  const spec=JSON.parse(readFileSync(root+'spec.json'));
+  const mode=JSON.parse(readFileSync(root+'.actor/input.json')).properties.mode.prefill;
+  assert.equal(mode,'preview');
+  let count=0;
+  const {summary}=await run(spec,{mode,apiKey:'private-example',query:'private-topic'},async(url,opts)=>{
+    assert.equal(url.pathname,'/v1/catalog');
+    assert(!opts.headers.Authorization);
+    count++;
+    return Response.json({code:'ok',data:{capabilities:[{id:spec.id,pricing:{price:'0.01',max_charge:'0.02'}}]}});
+  });
+  const row=quoteRow(spec,summary);
+  assert.equal(count,1);
+  assert.equal(row.resultFeeUSD,0);
+  assert.equal(row.contentRows,0);
+  assert.equal(row.apifyResultUSD,offers[spec.id][1]);
+  assert.equal(row.oneFeedApiMaxUSD,'0.02');
+  assert(!JSON.stringify(row).includes('private-'));
+  assert.throws(()=>quoteRow(spec,{...summary,mode:'live'}));
+});
