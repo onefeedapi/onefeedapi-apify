@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "douyin-account-analytics",
+  "title": "Douyin Account Analytics",
+  "description": "Measure engagement across one page of public clips by Douyin creator ID. The summary uses only clips with positive views and reported comments.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

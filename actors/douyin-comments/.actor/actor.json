@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
-  "name": "onefeedapi-douyin-comments",
+  "name": "douyin-video-comments",
   "title": "Douyin Video Comments",
-  "description": "Export top-level comments for a public Douyin video by its video ID.",
+  "description": "Export public top-level comments for a Douyin video ID. Use comment IDs to avoid counting pinned comments twice.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

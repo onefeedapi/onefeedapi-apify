@@ -16,8 +16,8 @@ for(const dir of readdirSync('actors')){
  });
  test(dir+' valid page',async()=>{
    assert(validate(live));let n=0;
-   const r=await run(spec,live,async(u,opt)=>{n++;assert.equal(u.pathname,'/v1/'+spec.id.replaceAll('.','/'));assert.equal(opt.headers['X-Max-Price'],live.maxPrice);assert.equal(opt.headers['Idempotency-Key'],live.requestId);assert(!u.href.includes(live.apiKey));return reply(spec.single?{item:{id:'12'}}:{items:[{id:'12'}]})});
-   assert.equal(n,1);assert.deepEqual(r.rows,[{id:'12'}]);
+   const r=await run(spec,live,async(u,opt)=>{n++;assert.equal(u.pathname,'/v1/'+spec.id.replaceAll('.','/'));assert.equal(opt.headers['X-Max-Price'],live.maxPrice);assert.equal(opt.headers['Idempotency-Key'],live.requestId);assert(!u.href.includes(live.apiKey));return reply(spec.fields.job?{item:{text:'sample'}}:spec.single?{item:{id:'12'}}:{items:[{id:'12'}]})});
+   assert.equal(n,1);assert.deepEqual(r.rows,spec.fields.job?[{text:'sample'}]:[{id:'12'}]);
  });
  test(dir+' input guard',async()=>{
   let n=0;for(const patch of [{apiKey:''},{maxPrice:'0'},{requestId:'x'},{token:'secret'},{mode:'other'}])await assert.rejects(run(spec,{...live,...patch},()=>n++));
@@ -62,4 +62,27 @@ test('offline input rejects billing fields, invalid filters and missing keywords
   for(const input of [{query:'test',apiKey:'mock'},{query:'test',sort:'invalid'},{}]){
     assert.throws(()=>execFileSync(process.execPath,['check-example.mjs','wechat-channels',JSON.stringify(input)],{stdio:'ignore'}));
   }
+});
+for (const t of JSON.parse(readFileSync('research.json'))) test('packaged '+t.name,async()=>{
+ const {run:exec}=await import('./actors/'+t.name+'/core.mjs');
+ const spec=JSON.parse(readFileSync('actors/'+t.name+'/spec.json'));
+ const opts={apiKey:'demo',mode:'live',maxPrice:'0.02',requestId:'demo-request-0001'};
+ const live={...opts,[spec.required]:'example'};
+ const mock=data=>async url=>{
+  assert.equal(url.pathname,'/v1/'+t.id.replaceAll('.','/'));
+  if(t.id==='wechat.posts.search')assert.equal(url.searchParams.get('type'),'article');
+  return Response.json({code:'ok',data});
+ };
+ if(spec.fields.job){
+  const p=await exec(spec,live,mock({item:{status:'processing',job:'hidden',retry_after_seconds:8}}));
+  assert.equal(p.job,'hidden');assert.equal(p.summary.retryAfterSeconds,8);
+  assert.equal(p.rows.length,0);assert(!JSON.stringify(p.summary).includes('hidden'));
+  await assert.rejects(exec(spec,{...live,job:p.job},mock({})));
+  const result=await exec(spec,{...opts,job:p.job},mock({item:{job:'hidden',text:'Hi'}}));
+  assert.deepEqual(result.rows,[{text:'Hi'}]);
+ }else{
+  const r=await exec(spec,live,mock(spec.single?{item:{id:'1'}}:{items:[{metrics:{views:2000,comments:30}},{metrics:{comments:1}}]}));
+  if(t.id==='douyin.users.videos.list')assert.equal(r.summary.commentsPerThousandViews,15);
+  assert(r.rows.length>0);
+ }
 });

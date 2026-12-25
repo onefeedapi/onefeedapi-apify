@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "rednote-note-details",
+  "title": "RedNote Note Details",
+  "description": "Inspect a Xiaohongshu post by its 24-character note ID. Keep missing counts blank when comparing engagement.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

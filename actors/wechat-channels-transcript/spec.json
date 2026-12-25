@@ -1,0 +1,20 @@
+{
+  "id": "wechat_channels.videos.transcript.get",
+  "required": "url",
+  "single": true,
+  "fields": {
+    "url": {
+      "title": "url",
+      "type": "string",
+      "description": "The video's share link, starting with weixin.qq.com/sph/",
+      "editor": "textfield"
+    },
+    "job": {
+      "title": "job",
+      "type": "string",
+      "description": "Private retrieval credential. Leave URL blank when retrieving.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  }
+}

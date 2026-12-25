@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "douyin-video-search",
+  "title": "Douyin Video Search",
+  "description": "Find clips on Douyin, the Chinese counterpart to TikTok. Try 骑行 for cycling and keep the publication window fixed.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

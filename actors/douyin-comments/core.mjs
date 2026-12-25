@@ -15,7 +15,9 @@ export async function run(spec,input,request=fetch) {
           (spec.fields[k].enum && !spec.fields[k].enum.includes(v))) throw Error('Invalid input parameter');
       url.searchParams.set(k,v.trim());
     }
-    if(spec.required && !url.searchParams.get(spec.required))throw Error('Missing '+spec.required);
+    if (spec.id==='wechat.posts.search') url.searchParams.set('type','article');
+    if (args.job && Object.keys(args).length!==1) throw Error('Supply job alone');
+    if (spec.required && !args.job && !url.searchParams.get(spec.required))throw Error('Missing '+spec.required);
     headers.Authorization='Bearer '+apiKey;
     headers['X-Max-Price']=maxPrice;
     headers['Idempotency-Key']=requestId;
@@ -35,5 +37,19 @@ export async function run(spec,input,request=fetch) {
   }
   const rows=spec.single?[body.data?.item??body.data]:body.data?.items;
   if(!Array.isArray(rows)||rows.some(x=>!x||typeof x!=='object'||Array.isArray(x)))throw Error('Unexpected response. Check usage before retrying.');
-  return {rows,summary:{mode,capability:spec.id,count:rows.length,requestId:body.request_id,priceUSD:body.meta?.billing?.amount,nextCursor:body.page?.next_cursor??null}};
+  const summary={mode,capability:spec.id,count:rows.length,requestId:body.request_id,priceUSD:body.meta?.billing?.amount,nextCursor:body.page?.next_cursor??null};
+  if(spec.fields.job){
+    const {job,...item}=rows[0];
+    if(job && (item.status==='processing'||body.meta?.result_status==='processing'||!item.text))
+      return {rows:[],job,summary:{...summary,count:0,status:'processing',retryAfterSeconds:item.retry_after_seconds||5,record:'JOB'}};
+    if(!item.text)throw Error('Missing transcript. Check usage before retrying.');
+    return {rows:[item],summary:{...summary,status:'complete'}};
+  }
+  if(spec.id==='douyin.users.videos.list'){
+    const valid=rows.filter(({metrics:m})=>Number.isFinite(m?.views)&&m.views>0&&Number.isFinite(m.comments));
+    const total=k=>valid.reduce((n,r)=>n+r.metrics[k],0);
+    summary.coveredClips=valid.length;
+    summary.commentsPerThousandViews=valid.length?+(total('comments')*1000/total('views')).toFixed(2):null;
+  }
+  return {rows,summary};
 }

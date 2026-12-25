@@ -4,15 +4,15 @@
   "single": false,
   "fields": {
     "id": {
-      "title": "Public ID",
-      "description": "Enter the public identifier as text, not a URL.",
+      "title": "id",
       "type": "string",
+      "description": "Video ID, a string of digits. With only a link or a share text, give it as url",
       "editor": "textfield"
     },
     "cursor": {
-      "title": "Cursor",
-      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "title": "cursor",
       "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
       "editor": "textfield"
     }
   }

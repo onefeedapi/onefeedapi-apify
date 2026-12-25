@@ -1,0 +1,39 @@
+{
+  "id": "douyin.videos.search",
+  "required": "query",
+  "single": false,
+  "fields": {
+    "query": {
+      "title": "query",
+      "type": "string",
+      "description": "Find clips on Douyin, the Chinese counterpart to TikTok. Try 骑行 for cycling and keep the publication window fixed.",
+      "editor": "textfield"
+    },
+    "sort": {
+      "title": "sort",
+      "type": "string",
+      "description": "Order: the platform's ranking, newest first, most liked first. Douyin does not serve most liked within a day; with that pair, a day's results come with each page in order of likes",
+      "enum": [
+        "relevance",
+        "latest",
+        "popular"
+      ]
+    },
+    "published_within": {
+      "title": "published within",
+      "type": "string",
+      "description": "Only videos posted within the last day, week or half year; any time when left out",
+      "enum": [
+        "day",
+        "week",
+        "half_year"
+      ]
+    },
+    "cursor": {
+      "title": "cursor",
+      "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
+      "editor": "textfield"
+    }
+  }
+}

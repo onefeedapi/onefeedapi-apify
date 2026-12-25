@@ -1,0 +1,13 @@
+{
+  "id": "wechat_mp.articles.get",
+  "required": "url",
+  "single": true,
+  "fields": {
+    "url": {
+      "title": "url",
+      "type": "string",
+      "description": "Link to the article, pasted as it is: the long link with __biz, mid, idx and sn, the short /s/ link, or a share text with one of them in it",
+      "editor": "textfield"
+    }
+  }
+}

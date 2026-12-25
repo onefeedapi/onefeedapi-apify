@@ -1,0 +1,20 @@
+{
+  "id": "douyin.videos.transcript.get",
+  "required": "url",
+  "single": true,
+  "fields": {
+    "url": {
+      "title": "url",
+      "type": "string",
+      "description": "Link to the video, pasted as it is: the https://www.douyin.com/video/… web link, a web link with modal_id in it, the page a share opens on a phone, the v.douyin.com short link the app copies, or a whole share text with one of these in it. A short link is opened once to see which video it leads to",
+      "editor": "textfield"
+    },
+    "job": {
+      "title": "job",
+      "type": "string",
+      "description": "Private retrieval credential. Leave URL blank when retrieving.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Douyin Video Search",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "description": "Preview checks pricing only. Live submits one metered request.",
+      "type": "string",
+      "enum": [
+        "preview",
+        "live"
+      ],
+      "default": "preview"
+    },
+    "query": {
+      "title": "query",
+      "type": "string",
+      "description": "Find clips on Douyin, the Chinese counterpart to TikTok. Try 骑行 for cycling and keep the publication window fixed.",
+      "editor": "textfield"
+    },
+    "sort": {
+      "title": "sort",
+      "type": "string",
+      "description": "Order: the platform's ranking, newest first, most liked first. Douyin does not serve most liked within a day; with that pair, a day's results come with each page in order of likes",
+      "enum": [
+        "relevance",
+        "latest",
+        "popular"
+      ]
+    },
+    "published_within": {
+      "title": "published within",
+      "type": "string",
+      "description": "Only videos posted within the last day, week or half year; any time when left out",
+      "enum": [
+        "day",
+        "week",
+        "half_year"
+      ]
+    },
+    "cursor": {
+      "title": "cursor",
+      "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
+      "editor": "textfield"
+    },
+    "apiKey": {
+      "title": "OneFeedAPI key",
+      "description": "Use a dedicated restricted key only for live queries.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxPrice": {
+      "title": "USD cap",
+      "description": "Maximum USD spend for this single request as a decimal string.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "requestId": {
+      "title": "Request ID",
+      "description": "Use a unique ID per page, 16 to 64 letters, digits or hyphens. Reuse only for an identical retry.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  },
+  "required": []
+}

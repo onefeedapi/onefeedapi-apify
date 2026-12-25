@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "douyin-video-transcript",
+  "title": "Douyin Video Transcript",
+  "description": "Transcribe a public Douyin video URL. Keep the returned timestamps for subtitle review and check names against the original audio.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

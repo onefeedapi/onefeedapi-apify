@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
-  "name": "onefeedapi-wechat-channels",
+  "name": "wechat-channels-video-search",
   "title": "WeChat Channels Video Search",
-  "description": "Find WeChat Channels videos by keyword with optional date and ordering filters.",
+  "description": "Search public WeChat Channels videos by keyword. Try 短剧 and compare recent releases with popular clips.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

@@ -1,0 +1,39 @@
+{
+  "id": "wechat.posts.search",
+  "required": "query",
+  "single": false,
+  "fields": {
+    "query": {
+      "title": "query",
+      "type": "string",
+      "description": "Find WeChat Official Account coverage of a topic. Try 咖啡节 for coffee festivals. Search results are article references, not full texts.",
+      "editor": "textfield"
+    },
+    "sort": {
+      "title": "sort",
+      "type": "string",
+      "description": "By relevance, by time published (newest first) or by how hot",
+      "enum": [
+        "relevance",
+        "latest",
+        "popular"
+      ]
+    },
+    "published_within": {
+      "title": "published within",
+      "type": "string",
+      "description": "Only those published in the last day, week or half year",
+      "enum": [
+        "day",
+        "week",
+        "half_year"
+      ]
+    },
+    "cursor": {
+      "title": "cursor",
+      "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
+      "editor": "textfield"
+    }
+  }
+}

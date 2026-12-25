@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "rednote-creator-analytics",
+  "title": "RedNote Creator Analytics",
+  "description": "Compare organic and sponsored Xiaohongshu performance. Use a PGY creator ID and keep the same window across creators.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

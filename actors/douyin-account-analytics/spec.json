@@ -1,0 +1,19 @@
+{
+  "id": "douyin.users.videos.list",
+  "required": "id",
+  "single": false,
+  "fields": {
+    "id": {
+      "title": "id",
+      "type": "string",
+      "description": "Account ID (the sec_uid, the string that starts with MS4w). With only a profile link or a share text, give it as url",
+      "editor": "textfield"
+    },
+    "cursor": {
+      "title": "cursor",
+      "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
+      "editor": "textfield"
+    }
+  }
+}

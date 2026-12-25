@@ -15,14 +15,14 @@
     },
     "query": {
       "title": "query",
-      "description": "A keyword or short phrase to search for.",
       "type": "string",
+      "description": "Search public WeChat Channels videos by keyword. Try 短剧 and compare recent releases with popular clips.",
       "editor": "textfield"
     },
     "sort": {
       "title": "sort",
-      "description": "Select one of the supported values.",
       "type": "string",
+      "description": "By relevance, by time published (newest first) or by how hot",
       "enum": [
         "relevance",
         "latest",
@@ -31,8 +31,8 @@
     },
     "published_within": {
       "title": "published within",
-      "description": "Select one of the supported values.",
       "type": "string",
+      "description": "Only those published in the last day, week or half year",
       "enum": [
         "day",
         "week",
@@ -40,9 +40,9 @@
       ]
     },
     "cursor": {
-      "title": "Cursor",
-      "description": "For another page, keep the same filters and use the previous nextCursor with a new request ID.",
+      "title": "cursor",
       "type": "string",
+      "description": "Previous nextCursor, with the same filters.",
       "editor": "textfield"
     },
     "apiKey": {

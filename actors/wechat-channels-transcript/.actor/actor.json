@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "wechat-channels-transcript",
+  "title": "WeChat Channels Transcript",
+  "description": "Transcribe a public weixin.qq.com/sph/ video. A duration check precedes transcription. Review the total cap and available balance before starting.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

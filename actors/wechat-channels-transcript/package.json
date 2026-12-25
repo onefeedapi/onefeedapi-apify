@@ -1,0 +1,1 @@
+{"name":"onefeedapi-actors","private":true,"type":"module","scripts":{"test":"node --test test.mjs native.test.mjs wechat.test.mjs"},"dependencies":{"ajv":"8.20.0","apify":"3.8.0"}}

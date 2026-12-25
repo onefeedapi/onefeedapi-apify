@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "wechat-article-reader",
+  "title": "WeChat Article Reader",
+  "description": "Read one public mp.weixin.qq.com article. Retain the source URL and publication date when building an internal reading list.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}

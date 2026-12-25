@@ -1,0 +1,72 @@
+[
+  {
+    "name": "rednote-note-details",
+    "slug": "rednote-note-details",
+    "title": "RedNote Note Details",
+    "id": "xiaohongshu.notes.get",
+    "desc": "Inspect a Xiaohongshu post by its 24-character note ID. Keep missing counts blank when comparing engagement."
+  },
+  {
+    "name": "rednote-creator-analytics",
+    "slug": "rednote-creator-analytics",
+    "title": "RedNote Creator Analytics",
+    "id": "xiaohongshu.pgy.creators.metrics",
+    "desc": "Compare organic and sponsored Xiaohongshu performance. Use a PGY creator ID and keep the same window across creators."
+  },
+  {
+    "name": "douyin-video-search",
+    "slug": "douyin-video-search",
+    "title": "Douyin Video Search",
+    "id": "douyin.videos.search",
+    "desc": "Find clips on Douyin, the Chinese counterpart to TikTok. Try 骑行 for cycling and keep the publication window fixed."
+  },
+  {
+    "name": "douyin-account-analytics",
+    "slug": "douyin-account-analytics",
+    "title": "Douyin Account Analytics",
+    "id": "douyin.users.videos.list",
+    "desc": "Measure engagement across one page of public clips by Douyin creator ID. The summary uses only clips with positive views and reported comments."
+  },
+  {
+    "name": "douyin-comments",
+    "slug": "douyin-video-comments",
+    "title": "Douyin Video Comments",
+    "id": "douyin.videos.comments.list",
+    "desc": "Export public top-level comments for a Douyin video ID. Use comment IDs to avoid counting pinned comments twice."
+  },
+  {
+    "name": "douyin-video-transcript",
+    "slug": "douyin-video-transcript",
+    "title": "Douyin Video Transcript",
+    "id": "douyin.videos.transcript.get",
+    "desc": "Transcribe a public Douyin video URL. Keep the returned timestamps for subtitle review and check names against the original audio."
+  },
+  {
+    "name": "wechat-article-search",
+    "slug": "wechat-article-search",
+    "title": "WeChat Article Search",
+    "id": "wechat.posts.search",
+    "desc": "Find WeChat Official Account coverage of a topic. Try 咖啡节 for coffee festivals. Search results are article references, not full texts."
+  },
+  {
+    "name": "wechat-article-reader",
+    "slug": "wechat-article-reader",
+    "title": "WeChat Article Reader",
+    "id": "wechat_mp.articles.get",
+    "desc": "Read one public mp.weixin.qq.com article. Retain the source URL and publication date when building an internal reading list."
+  },
+  {
+    "name": "wechat-channels",
+    "slug": "wechat-channels-video-search",
+    "title": "WeChat Channels Video Search",
+    "id": "wechat_channels.videos.search",
+    "desc": "Search public WeChat Channels videos by keyword. Try 短剧 and compare recent releases with popular clips."
+  },
+  {
+    "name": "wechat-channels-transcript",
+    "slug": "wechat-channels-transcript",
+    "title": "WeChat Channels Transcript",
+    "id": "wechat_channels.videos.transcript.get",
+    "desc": "Transcribe a public weixin.qq.com/sph/ video. A duration check precedes transcription. Review the total cap and available balance before starting."
+  }
+]

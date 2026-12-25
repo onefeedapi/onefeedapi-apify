@@ -1,0 +1,13 @@
+{
+  "id": "xiaohongshu.notes.get",
+  "required": "id",
+  "single": true,
+  "fields": {
+    "id": {
+      "title": "id",
+      "type": "string",
+      "description": "Note ID, 24 hexadecimal characters. With only a link or a share text, give it as url",
+      "editor": "textfield"
+    }
+  }
+}

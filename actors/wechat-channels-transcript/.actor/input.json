@@ -1,0 +1,50 @@
+{
+  "title": "WeChat Channels Transcript",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "description": "Preview checks pricing only. Live submits one metered request.",
+      "type": "string",
+      "enum": [
+        "preview",
+        "live"
+      ],
+      "default": "preview"
+    },
+    "url": {
+      "title": "url",
+      "type": "string",
+      "description": "The video's share link, starting with weixin.qq.com/sph/",
+      "editor": "textfield"
+    },
+    "job": {
+      "title": "job",
+      "type": "string",
+      "description": "Private retrieval credential. Leave URL blank when retrieving.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "apiKey": {
+      "title": "OneFeedAPI key",
+      "description": "Use a dedicated restricted key only for live queries.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxPrice": {
+      "title": "USD cap",
+      "description": "Maximum USD spend for this single request as a decimal string.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "requestId": {
+      "title": "Request ID",
+      "description": "Use a unique ID per page, 16 to 64 letters, digits or hyphens. Reuse only for an identical retry.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  },
+  "required": []
+}

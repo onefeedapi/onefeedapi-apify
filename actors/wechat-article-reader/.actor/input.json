@@ -1,0 +1,43 @@
+{
+  "title": "WeChat Article Reader",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "description": "Preview checks pricing only. Live submits one metered request.",
+      "type": "string",
+      "enum": [
+        "preview",
+        "live"
+      ],
+      "default": "preview"
+    },
+    "url": {
+      "title": "url",
+      "type": "string",
+      "description": "Link to the article, pasted as it is: the long link with __biz, mid, idx and sn, the short /s/ link, or a share text with one of them in it",
+      "editor": "textfield"
+    },
+    "apiKey": {
+      "title": "OneFeedAPI key",
+      "description": "Use a dedicated restricted key only for live queries.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxPrice": {
+      "title": "USD cap",
+      "description": "Maximum USD spend for this single request as a decimal string.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "requestId": {
+      "title": "Request ID",
+      "description": "Use a unique ID per page, 16 to 64 letters, digits or hyphens. Reuse only for an identical retry.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  },
+  "required": []
+}

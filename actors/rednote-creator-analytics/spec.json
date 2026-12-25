@@ -1,0 +1,31 @@
+{
+  "id": "xiaohongshu.pgy.creators.metrics",
+  "required": "id",
+  "single": false,
+  "fields": {
+    "id": {
+      "title": "id",
+      "type": "string",
+      "description": "PGY creator ID, 24 hexadecimal characters; take it from the PGY creator search",
+      "editor": "textfield"
+    },
+    "window": {
+      "title": "window",
+      "type": "string",
+      "description": "The period: the last 30 or the last 90 days",
+      "enum": [
+        "30d",
+        "90d"
+      ]
+    },
+    "tab": {
+      "title": "tab",
+      "type": "string",
+      "description": "Whose figures: everyday for the creator's everyday notes, sponsored for the sponsored ones; everyday by default, as the two tabs of the creator's PGY page",
+      "enum": [
+        "everyday",
+        "sponsored"
+      ]
+    }
+  }
+}

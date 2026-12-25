@@ -1,20 +1,19 @@
 # Douyin Video Comments
 
-Export top-level comments for a public Douyin video by its video ID.
+Export public top-level comments for a Douyin video ID. Use comment IDs to avoid counting pinned comments twice.
 
-## Preview without credentials
+## Preview first
 
-Run with {}. The Actor reads the OneFeedAPI public catalog and writes the price and parameter names to OUTPUT. Preview does not retrieve social content. Apify compute and storage may still cost money.
+Run with {} for current pricing in OUTPUT. This reads the public catalog only. Apify compute and storage may have separate fees.
 
-## Live run
+## Fetch once
 
-Select live, supply your own restricted OneFeedAPI key in the encrypted field, a positive maxPrice in USD and a unique requestId. Required input: id (string). Use public data only. One run makes at most one live request, without automatic retries. Successful empty pages may use credits. Failed requests are free. Review usage before retrying.
+In the Input form, choose live, enter your own restricted [OneFeedAPI key](https://onefeedapi.com/en/console/), a positive USD maxPrice and a fresh requestId of 16–64 letters, numbers or hyphens. Supply id as text. [Field guide and fees](https://onefeedapi.com/apis/douyin/videos/comments/list/).
 
-- **id** — Enter the public identifier as text, not a URL.
-- **cursor** — For another page, keep the same filters and use the previous nextCursor with a new request ID.
+Example public parameters (replace with your own authorized input)
 
-Live rows go to the default dataset. OUTPUT contains a summary and nextCursor when available. Restrict access to the stored results.
+    {"id":"YOUR_PUBLIC_ID"}
 
-## Usage limits
+Use the Dataset for CSV or JSON. Review the OUTPUT record for billing and status. No retries. Failed requests are free, but successful empty pages may cost credits. Check usage after a timeout before starting again. Do not share private run storage.
 
-Live mode uses your existing OneFeedAPI account credits. The USD limit applies to the data request only. It does not cap Apify charges. This independent integration is maintained by OneFeedAPI.
+For the next page copy nextCursor to cursor, keep the filters and use a new requestId. Stop on a missing or repeated cursor.

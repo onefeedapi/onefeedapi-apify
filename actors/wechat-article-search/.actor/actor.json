@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "wechat-article-search",
+  "title": "WeChat Article Search",
+  "description": "Find WeChat Official Account coverage of a topic. Try 咖啡节 for coffee festivals. Search results are article references, not full texts.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input.json",
+  "output": "./output.json"
+}
