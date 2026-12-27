@@ -1,5 +1,7 @@
 # Apify 小红书、抖音和微信数据工具
 
+[导入三个 Apify 数据处理模板到 n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/apify) · 公众号文章去重、小红书询价统计、抖音热榜排序。内置示例免密钥，不会启动采集。
+
 [Ten research Actors · RedNote, Douyin and WeChat · 十个数据工具与使用示例](RESEARCH.md)
 
 [微信公众号搜索 · WeChat article search](https://apify.com/onefeedapi/wechat-official-account-articles) — `{"mode":"apify","query":"咖啡节"}` · $0.03 per non-empty page, no OneFeedAPI key. 默认预览不查数据，选 apify 后按非空页计费。

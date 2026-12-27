@@ -1,5 +1,7 @@
 # Apify Actors for RedNote, Douyin and WeChat
 
+[Import three Apify dataset workflows into n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/apify) · Deduplicate WeChat articles, count RedNote purchase questions or rank Douyin trends. Try sample data without a key.
+
 ### Open the right Actor · 直接打开工具
 
 - RedNote · [Find notes by keyword](https://apify.com/onefeedapi/xiaohongshu-note-search) → [Export comments for one note](https://apify.com/onefeedapi/xiaohongshu-comment-export)

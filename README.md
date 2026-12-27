@@ -1,5 +1,9 @@
 # Apify 小红书、抖音和微信数据工具 · Apify Actors for RedNote, Douyin and WeChat
 
+[Import three Apify dataset workflows into n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/apify) · Deduplicate WeChat articles, count RedNote purchase questions or rank Douyin trends. Try sample data without a key.
+
+[导入三个 Apify 数据处理模板到 n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/apify) · 公众号文章去重、小红书询价统计、抖音热榜排序。内置示例免密钥，不会启动采集。
+
 ### Open the right Actor · 直接打开工具
 
 - RedNote · [Find notes by keyword](https://apify.com/onefeedapi/xiaohongshu-note-search) → [Export comments for one note](https://apify.com/onefeedapi/xiaohongshu-comment-export)
