@@ -1,5 +1,13 @@
 # Apify 小红书、抖音和微信数据工具 · Apify Actors for RedNote, Douyin and WeChat
 
+### Open the right Actor · 直接打开工具
+
+- RedNote · [Find notes by keyword](https://apify.com/onefeedapi/xiaohongshu-note-search) → [Export comments for one note](https://apify.com/onefeedapi/xiaohongshu-comment-export)
+- Douyin · [Check current hot searches](https://apify.com/onefeedapi/douyin-trends) or [inspect a specific video](https://apify.com/onefeedapi/douyin-video-media-links)
+- WeChat · [Search public account articles](https://apify.com/onefeedapi/wechat-official-account-articles)
+
+Leave mode on preview to inspect pricing. A price_preview row is a quote, so exclude it from content counts. Choose apify only when you want to pay through Apify. [Check listing status without running Actors](store-check.py) with `python3 store-check.py`.
+
 [Ten research Actors · RedNote, Douyin and WeChat · 十个数据工具与使用示例](RESEARCH.md)
 
 [微信公众号搜索 · WeChat article search](https://apify.com/onefeedapi/wechat-official-account-articles) — `{"mode":"apify","query":"咖啡节"}` · $0.03 per non-empty page, no OneFeedAPI key. 默认预览不查数据，选 apify 后按非空页计费。
