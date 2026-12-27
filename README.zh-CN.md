@@ -1,5 +1,16 @@
 # Apify 小红书、抖音和微信数据工具
 
+## 用现有数据试跑
+
+下载 JSON 并导入 n8n，先运行内置样例，再换成脱敏数据。练习不会发起采集。另行运行 Apify 或查询实时数据可能产生费用。右栏技能用于整理后续分析。
+
+| Task / 任务 | Saved dataset | n8n JSON | Agent skill |
+|---|---|---|---|
+| WeChat · article IDs | [Apify](https://apify.com/onefeedapi/wechat-official-account-articles) | [Tutorial](https://github.com/onefeedapi/n8n-nodes-onefeedapi/blob/main/examples/tutorials/wechat.json) | [wechat-brief](https://github.com/onefeedapi/skills/tree/main/wechat-brief) |
+| RedNote · buying questions | [Apify](https://apify.com/onefeedapi/xiaohongshu-comment-export) | [Tutorial](https://github.com/onefeedapi/n8n-nodes-onefeedapi/blob/main/examples/tutorials/rednote.json) | [comment-themes](https://github.com/onefeedapi/skills/tree/main/comment-themes) |
+| Douyin · ranked topics | [Apify](https://apify.com/onefeedapi/douyin-trends) | [Tutorial](https://github.com/onefeedapi/n8n-nodes-onefeedapi/blob/main/examples/tutorials/douyin.json) | [douyin-trend-brief](https://github.com/onefeedapi/skills/tree/main/douyin-trend-brief) |
+| Douyin · FAQ | Manual JSON | [Tutorial](https://github.com/onefeedapi/n8n-nodes-onefeedapi/blob/main/examples/tutorials/douyin-faq.json) | [douyin-comment-faq](https://github.com/onefeedapi/skills/tree/main/douyin-comment-faq) |
+
 [导入三个 Apify 数据处理模板到 n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/apify) · 公众号文章去重、小红书询价统计、抖音热榜排序。内置示例免密钥，不会启动采集。
 
 [Ten research Actors · RedNote, Douyin and WeChat · 十个数据工具与使用示例](RESEARCH.md)
