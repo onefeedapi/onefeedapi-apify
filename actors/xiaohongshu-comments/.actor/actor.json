@@ -6,5 +6,67 @@
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",
-  "output": "./output.json"
+  "output": "./output.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Results or quote",
+          "transformation": {
+            "fields": [
+              "recordType",
+              "text",
+              "id",
+              "post_id",
+              "parent_id",
+              "published_at",
+              "metrics",
+              "apifyResultUSD",
+              "unit",
+              "nextStep"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        },
+        "results": {
+          "title": "Comments",
+          "transformation": {
+            "fields": [
+              "text",
+              "id",
+              "post_id",
+              "parent_id",
+              "published_at",
+              "metrics"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        },
+        "quote": {
+          "title": "Price preview",
+          "transformation": {
+            "fields": [
+              "recordType",
+              "capability",
+              "apifyResultUSD",
+              "unit",
+              "contentRows",
+              "resultFeeUSD",
+              "requiredField",
+              "acceptedFields",
+              "nextStep"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
 }
