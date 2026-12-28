@@ -2,6 +2,12 @@
 
 [下载三个免费工作流](https://github.com/onefeedapi/n8n-nodes-onefeedapi/releases/tag/apify-exports-v1)，先用内置样例检查导出结果。公众号样例中有两篇同名文章，按文章 ID 去重后，两篇都会保留。
 
+## Apify 示例任务
+
+预览仅显示报价。评论和视频任务需填写有权使用的公开 ID，再选择付费模式。Apify 可能另收平台费用。
+
+[上海咖啡店新笔记](https://apify.com/onefeedapi/xiaohongshu-note-search/examples/rednote-shanghai-coffee) · [小红书商品询价评论](https://apify.com/onefeedapi/xiaohongshu-comment-export/examples/rednote-product-questions) · [抖音上升趋势](https://apify.com/onefeedapi/douyin-trends/examples/douyin-rising-topics) · [授权抖音视频媒体信息](https://apify.com/onefeedapi/douyin-video-media-links/examples/douyin-video-file-check) · [微信公众号新能源车政策周报](https://apify.com/onefeedapi/wechat-official-account-articles/examples/wechat-ev-policy-news)
+
 ## 用现有数据试跑
 
 下载 JSON 并导入 n8n，先运行内置样例，再换成脱敏数据。练习不会发起采集。另行运行 Apify 或查询实时数据可能产生费用。右栏技能用于整理后续分析。

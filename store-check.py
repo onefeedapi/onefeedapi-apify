@@ -17,11 +17,13 @@ def get(path):
 def check(fetch=get):
     results=fetch('store?search=onefeedapi&limit=100')
     found={row['id'] for row in results['items']}
-    print('Actor | Public | Listed | In first 100 brand results')
+    inclusive=fetch('store?search=onefeedapi&limit=100&includeUnrunnableActors=true')
+    all_found={row['id'] for row in inclusive['items']}
+    print('Actor | Public | Listed | Default search | Including filtered Actors')
     for slug in ('xiaohongshu-note-search','xiaohongshu-comment-export','douyin-trends',
                  'douyin-video-media-links','wechat-official-account-articles'):
         actor=fetch('acts/onefeedapi~'+slug)
-        print(slug,actor['isPublic'],actor['isListed'],actor['id'] in found,sep=' | ')
+        print(slug,actor['isPublic'],actor['isListed'],actor['id'] in found,actor['id'] in all_found,sep=' | ')
 
 if __name__=='__main__':
     check()

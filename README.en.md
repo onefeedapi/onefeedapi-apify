@@ -2,6 +2,12 @@
 
 [Download the three n8n workflows](https://github.com/onefeedapi/n8n-nodes-onefeedapi/releases/tag/apify-exports-v1) and test a saved export before paying for another run. For example, two WeChat articles can have the same headline. The sample keeps both IDs and removes just the repeated row.
 
+## Apify example tasks
+
+Preview shows pricing only. For comments or video files, add your own public ID before selecting a paid mode. Apify platform costs may apply.
+
+[Shanghai coffee shops on RedNote](https://apify.com/onefeedapi/xiaohongshu-note-search/examples/rednote-shanghai-coffee) · [RedNote buying questions](https://apify.com/onefeedapi/xiaohongshu-comment-export/examples/rednote-product-questions) · [Rising Douyin topics](https://apify.com/onefeedapi/douyin-trends/examples/douyin-rising-topics) · [Authorized video files](https://apify.com/onefeedapi/douyin-video-media-links/examples/douyin-video-file-check) · [WeChat EV policy digest](https://apify.com/onefeedapi/wechat-official-account-articles/examples/wechat-ev-policy-news)
+
 ## Work with a saved export
 
 Import the JSON file into n8n and run the sample first. The tutorial uses local data. Starting a separate Apify run or fetching live data can incur charges. Use the linked skill to interpret the results.
