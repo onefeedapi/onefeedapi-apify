@@ -191,7 +191,7 @@ With no input, the Actor reads the [public catalog](https://onefeedapi.com/v1/ca
 
 For live data select live, provide a restricted key using the encrypted input field and specify a maximum USD price and a unique request ID. Use one run per page. Successful empty pages may use credits. Failed requests are free. Never put credentials in source files, URLs, or public datasets.
 
-[API documentation](https://onefeedapi.com/docs/) · [Pricing](https://onefeedapi.com/pricing/) · [Contact](mailto:support@onefeedapi.com)
+[API documentation](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-apify) · [Contact](mailto:support@onefeedapi.com)
 
 ## Rebuild
 
