@@ -1,0 +1,27 @@
+{
+  "wechat-articles": {
+    "slug": "wechat-official-account-articles",
+    "title": "WeChat Official Account Article Scraper & Search",
+    "description": "Search WeChat Official Account articles by keyword, list a publisher’s posts by ID or extract article text from a public URL. Export CSV or JSON. 微信公众号文章搜索与全文。 Apify mode costs $0.03 per non-empty page. Preview returns a quote only."
+  },
+  "xiaohongshu-comments": {
+    "slug": "xiaohongshu-comment-export",
+    "title": "Xiaohongshu Comments Scraper | RedNote CSV & JSON",
+    "description": "Export Xiaohongshu comments by note ID to CSV or JSON. Review RedNote questions about pricing, stock and shipping in a spreadsheet or n8n. 小红书评论导出。 Apify mode costs $0.03 per non-empty page. Preview returns a quote only."
+  },
+  "xiaohongshu-search": {
+    "slug": "xiaohongshu-note-search",
+    "title": "Xiaohongshu Search Scraper | RedNote Notes by Keyword",
+    "description": "Search RedNote (Xiaohongshu) notes by keyword. Filter by video or image and sort by newest, most saved or most commented. Export note IDs for follow-up research. 小红书笔记搜索。 Apify mode costs $0.03 per non-empty page. Preview is a quote."
+  },
+  "douyin-media": {
+    "slug": "douyin-video-media-links",
+    "title": "Douyin Video Scraper | Metadata & Media Links by ID",
+    "description": "Enter a Douyin video ID to retrieve metadata and available media links for content you have permission to use. Check one video per run. 抖音视频信息与媒体链接。 Apify mode costs $0.0075 per successful result. Preview returns a quote only."
+  },
+  "douyin-trends": {
+    "slug": "douyin-trends",
+    "title": "Douyin Trends Scraper | Hot Search & Music Rankings",
+    "description": "Export Douyin trending topics, rising searches or music rankings as a snapshot. Compare daily positions in Google Sheets or n8n. 抖音热搜榜和上升榜。 Apify mode costs $0.003 per non-empty page. Preview returns a quote only."
+  }
+}

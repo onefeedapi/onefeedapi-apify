@@ -9,7 +9,7 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
   const unit=spec.single?'video media result':'non-empty page';
   const mode=schema.properties.mode;
   mode.enum=['preview','apify','live'];
-  mode.enumTitles=['Preview prices','Pay via Apify · No API key','Live with your own OneFeedAPI key'];
+  mode.enumTitles=['Preview · Export price and input requirements only','Pay via Apify · No API key','Live with your own OneFeedAPI key'];
   mode.description='Preview never requests live data. Apify mode uses Apify credits, $'+price+' per '+unit+'. Live uses your own OneFeedAPI credits.';
   if(schema.properties.cursor)schema.properties.cursor.description='Paid plans can continue with nextCursor. Keep filters unchanged. In live mode, use a new request ID.';
   writeFileSync(dir+'.actor/input.json',JSON.stringify(schema,null,2)+'\n');
@@ -39,3 +39,11 @@ for(const name of ['xiaohongshu-search','xiaohongshu-comments','douyin-trends','
 }
 
 await import('./upgrade.mjs');
+
+// Store URLs are stable even when the display titles change.
+const listings=JSON.parse(readFileSync('listings.json','utf8'));
+for (const [folder,{title,description}] of Object.entries(listings)) {
+  const path='actors/'+folder+'/.actor/actor.json';
+  const manifest=JSON.parse(readFileSync(path,'utf8'));
+  writeFileSync(path,JSON.stringify({...manifest,title,description},null,2)+'\n');
+}

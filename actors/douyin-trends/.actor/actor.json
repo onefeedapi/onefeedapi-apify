@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "onefeedapi-douyin-trends",
-  "title": "Douyin Trends",
-  "description": "Read a Douyin ranking such as hot searches, rising topics or music.",
+  "title": "Douyin Trends Scraper | Hot Search & Music Rankings",
+  "description": "Export Douyin trending topics, rising searches or music rankings as a snapshot. Compare daily positions in Google Sheets or n8n. 抖音热搜榜和上升榜。 Apify mode costs $0.003 per non-empty page. Preview returns a quote only.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

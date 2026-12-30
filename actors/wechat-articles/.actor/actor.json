@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "onefeedapi-wechat-articles",
-  "title": "WeChat Official Account Articles",
-  "description": "Search WeChat articles by keyword, list posts by account ID or read a public article URL. One request per run.",
+  "title": "WeChat Official Account Article Scraper & Search",
+  "description": "Search WeChat Official Account articles by keyword, list a publisher’s posts by ID or extract article text from a public URL. Export CSV or JSON. 微信公众号文章搜索与全文。 Apify mode costs $0.03 per non-empty page. Preview returns a quote only.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

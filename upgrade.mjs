@@ -11,9 +11,6 @@ schema.properties={mode,query:field('Search keyword · 文章关键词','Choose 
  published_within:field('Keyword time window','Only for keyword search.',['day','week','half_year']),...props};
 schema.properties.tab.description='Only with account id. Leave blank for keyword or URL.';
 save('.actor/input.json',schema);
-const actor=JSON.parse(read('.actor/actor.json'));
-actor.description='Search WeChat articles by keyword, list posts by account ID or read a public article URL. One request per run.';
-save('.actor/actor.json',actor);
 copyFileSync('wechat.mjs',dir+'wechat.mjs');
 writeFileSync(dir+'main.mjs',"import {selectArticleInput} from './wechat.mjs';\n"+readFileSync('native-main.mjs','utf8')
   .replace('const spec=', 'const baseSpec=').replace('const input=await Actor.getInput()??{};', 'const [spec,input]=selectArticleInput(baseSpec,await Actor.getInput()??{});'));

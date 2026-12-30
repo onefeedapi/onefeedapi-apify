@@ -35,7 +35,14 @@ test('all five public examples match their Actor schemas and requests', async ()
   assert.equal(examples.length,names.length);
   for (const [i, [,slug,json]] of examples.entries()) {
     const read = f=>JSON.parse(readFileSync('actors/'+names[i]+'/'+f));
-    assert.equal(slug,read('.actor/actor.json').title.toLowerCase().replaceAll(' ','-'));
+    const listing=JSON.parse(readFileSync('listings.json','utf8'))[names[i]];
+    const manifest=read('.actor/actor.json');
+    assert.equal(slug,listing.slug);
+    assert.equal(manifest.title,listing.title);
+    assert.equal(manifest.description,listing.description);
+    assert(listing.title.length <= 60 && listing.description.length <= 250);
+    const {offers}=await import('./native.mjs');
+    assert(listing.description.includes('$'+offers[read('spec.json').id][1]+' per '));
     const args = JSON.parse(json);
     const input = {mode:'live',apiKey:'mock',maxPrice:'0.01',requestId:'example-0000000001',...args};
     assert(new Ajv({strict:false}).validate(read('.actor/input.json'),input));

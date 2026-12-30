@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "onefeedapi-xiaohongshu-search",
-  "title": "Xiaohongshu Note Search",
-  "description": "Search public notes by keyword and filter by post type, recency or engagement.",
+  "title": "Xiaohongshu Search Scraper | RedNote Notes by Keyword",
+  "description": "Search RedNote (Xiaohongshu) notes by keyword. Filter by video or image and sort by newest, most saved or most commented. Export note IDs for follow-up research. 小红书笔记搜索。 Apify mode costs $0.03 per non-empty page. Preview is a quote.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",

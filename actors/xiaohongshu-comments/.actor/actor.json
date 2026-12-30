@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "onefeedapi-xiaohongshu-comments",
-  "title": "Xiaohongshu Comment Export",
-  "description": "Export a page of top-level public comments by note ID.",
+  "title": "Xiaohongshu Comments Scraper | RedNote CSV & JSON",
+  "description": "Export Xiaohongshu comments by note ID to CSV or JSON. Review RedNote questions about pricing, stock and shipping in a spreadsheet or n8n. 小红书评论导出。 Apify mode costs $0.03 per non-empty page. Preview returns a quote only.",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
   "input": "./input.json",
