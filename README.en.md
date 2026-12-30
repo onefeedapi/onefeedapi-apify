@@ -1,5 +1,23 @@
 # Apify Actors for RedNote, Douyin and WeChat
 
+## Plan one search before running an Actor · 先估算再运行
+
+Choose Preview to inspect requirements. A preview row contains no social data. For a paid request, select Pay via Apify and set a run limit. Keep personal API key fields blank in that mode. Prices below cover result events only. Check the Store for current pricing and platform fees.
+
+| Start with | Provide | Result charge |
+|---|---|---|
+| [WeChat Official Account articles](https://apify.com/onefeedapi/wechat-official-account-articles) | One keyword, account ID or article URL | $0.03 per non-empty page |
+| [Xiaohongshu note search](https://apify.com/onefeedapi/xiaohongshu-note-search) | A keyword such as 上海咖啡 | $0.03 per non-empty page |
+| [RedNote comment export](https://apify.com/onefeedapi/xiaohongshu-comment-export) | The public ID of one selected note | $0.03 per non-empty page |
+| [Douyin trending topics](https://apify.com/onefeedapi/douyin-trends) | One board, such as rising | $0.003 per non-empty page |
+| [Douyin video links](https://apify.com/onefeedapi/douyin-video-media-links) | An authorized video ID | $0.0075 per video result |
+
+One note search and two comment pages would cost $0.09 in result fees. A page can contain multiple records. Reuse an existing dataset before ordering another page.
+
+Run `node budget.mjs --xiaohongshu-search 1 --xiaohongshu-comments 2` locally with Node 22. [The calculator](budget.mjs) makes no requests and sets no account limits. [Compare saved exports in n8n](https://github.com/onefeedapi/n8n-nodes-onefeedapi/tree/main/examples/monitoring).
+
+本地估算无需密钥。预览只展示输入要求和报价。按页计价的工具中，一页可能包含多条记录，平台费用另计。
+
 [Download the three n8n workflows](https://github.com/onefeedapi/n8n-nodes-onefeedapi/releases/tag/apify-exports-v1) and test a saved export before paying for another run. For example, two WeChat articles can have the same headline. The sample keeps both IDs and removes just the repeated row.
 
 ## Apify example tasks
